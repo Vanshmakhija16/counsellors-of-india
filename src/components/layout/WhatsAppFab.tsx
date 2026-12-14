@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useTenantAccent } from '@/lib/useTenantAccent'
 
 const WHATSAPP_NUMBER = '918854030924'
-const CALENDLY_URL = 'https://calendly.com/counsellorsofindia-coi/30min'
+const CALENDLY_URL = 'https://calendly.com/hello-counsellorsofindia/30min'
 
 declare global {
   interface Window {
@@ -134,6 +134,23 @@ export default function WhatsAppFab() {
         @media (max-width: 480px) {
           .fab-stack { gap: 8px; }
           .fab-tip { display: none; }
+        }
+        /* Laptops/desktops only: widen the Calendly popup so it shows the
+           event details on the left and the date picker on the right. */
+        @media (min-width: 1024px) {
+          .calendly-popup {
+            position: fixed !important;
+            top: 50% !important;
+            left: 50% !important;
+            right: auto !important;
+            bottom: auto !important;
+            margin: 0 !important;
+            width: 1400px !important;
+            max-width: 96vw !important;
+            height: 720px !important;
+            max-height: 90vh !important;
+            transform: translate(-50%, -50%) !important;
+          }
         }
       `}</style>
       <div
