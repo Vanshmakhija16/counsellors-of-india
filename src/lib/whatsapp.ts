@@ -85,7 +85,7 @@ export const sendBookingConfirmation = async (
       type: "template",
 
       template: {
-        name: "booking_details",
+        name: "booking_details_v2",
 
         language: {
           code: "en_US",
@@ -191,7 +191,7 @@ export const sendTherapistBookingAlert = async (
       type: "template",
 
       template: {
-        name: "therapist_session_request",
+        name: "therapist_session_request_v2",
 
         language: {
           code: "en_US",
