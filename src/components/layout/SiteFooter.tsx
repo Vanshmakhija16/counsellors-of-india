@@ -146,7 +146,7 @@ export default function SiteFooter({ tenant = DEFAULT_TENANT }: { tenant?: SiteF
 
         <div className="pfoot-bottom">
           <div className="pfoot-bottom-l">
-            <span>© {new Date().getFullYear()} {tenant.brandName}. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} Unihead Inovation Pvt. Ltd. All rights reserved.</span>
           
           </div>
           {/* <div className="pfoot-badges"> */}
