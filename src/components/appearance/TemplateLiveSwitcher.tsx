@@ -13,6 +13,7 @@ const META: Record<TemplateId, { slug: string; t: string }> = {
   classic5: { slug: 'classic5', t: 't5' },
   classic6: { slug: 'classic6', t: 't6' },
   classic7: { slug: 'classic7', t: 't7' },
+  classic8: { slug: 'classic8', t: 't8' },
 }
 
 interface Props {
